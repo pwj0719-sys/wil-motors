@@ -1,0 +1,57 @@
+[
+  {
+    "id": "d001",
+    "slug": "chen-yamaha-bws125",
+    "customerName": "陳先生",
+    "vehicleName": "YAMAHA BWS 125",
+    "vehicleModel": "消光深夜藍",
+    "deliveryDate": "2024-05-15",
+    "images": ["/images/deliveries/delivery-001-1.jpg", "/images/deliveries/delivery-001-2.jpg"],
+    "testimonial": "WIL MOTORS的服務非常專業，從選車到交車整個過程都解釋得很清楚。BWS騎起來真的很舒服，輪徑大過彎穩定多了，非常推薦！",
+    "featured": true
+  },
+  {
+    "id": "d002",
+    "slug": "lin-kymco-many110",
+    "customerName": "林小姐",
+    "vehicleName": "KYMCO MANY 110",
+    "vehicleModel": "珍珠白",
+    "deliveryDate": "2024-06-02",
+    "images": ["/images/deliveries/delivery-002-1.jpg"],
+    "testimonial": "這是我第一輛機車，老闆很有耐心解答我的問題，也幫我做了完整的交車前檢查。MANY 110很輕巧，新手很好上手，謝謝WIL MOTORS！",
+    "featured": true
+  },
+  {
+    "id": "d003",
+    "slug": "wang-sym-jet-sl",
+    "customerName": "王先生",
+    "vehicleName": "SYM JET SL 125",
+    "vehicleModel": "戰鬥黑",
+    "deliveryDate": "2024-07-18",
+    "images": ["/images/deliveries/delivery-003-1.jpg", "/images/deliveries/delivery-003-2.jpg"],
+    "testimonial": "JET SL的外觀就是我要的感覺，拉風又實用。WIL MOTORS報的價格很實在，售後服務也很用心，以後保養也會繼續來這裡！",
+    "featured": false
+  },
+  {
+    "id": "d004",
+    "slug": "huang-yamaha-bws125-red",
+    "customerName": "黃先生",
+    "vehicleName": "YAMAHA BWS 125",
+    "vehicleModel": "熱情紅",
+    "deliveryDate": "2024-08-20",
+    "images": ["/images/deliveries/delivery-004-1.jpg"],
+    "testimonial": "已經是第二次在WIL MOTORS買車了，服務一如既往地好，很有誠意。這次換了紅色BWS，每次騎出去都很有存在感，超滿意！",
+    "featured": false
+  },
+  {
+    "id": "d005",
+    "slug": "liu-kymco-agility125",
+    "customerName": "劉小姐",
+    "vehicleName": "KYMCO Agility 125",
+    "vehicleModel": "月光白",
+    "deliveryDate": "2024-09-10",
+    "images": ["/images/deliveries/delivery-005-1.jpg"],
+    "testimonial": "租車方案很划算，車況也保養得很好。老闆還特別教我幾個注意事項，感覺很負責任，下次要換車一定來WIL MOTORS！",
+    "featured": true
+  }
+]

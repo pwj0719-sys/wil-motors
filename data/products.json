@@ -1,0 +1,168 @@
+[
+  {
+    "id": "p001",
+    "slug": "yamaha-bws125",
+    "name": "YAMAHA BWS 125",
+    "category": "機車整車",
+    "description": "YAMAHA BWS 125 大輪徑速克達，越野風格外觀搭配都會實用性能，前後14吋大輪徑提供優異的穩定性與通過性，是台灣街頭最受歡迎的速克達之一。引擎採用SOHC四行程單缸125cc，配備藍牙儀表與智能鑰匙系統，燃油效率出色，每公升可達40km以上。",
+    "price": 88000,
+    "salePrice": 85000,
+    "stock": 3,
+    "images": ["/images/products/bws125-1.jpg", "/images/products/bws125-2.jpg"],
+    "specifications": {
+      "引擎": "SOHC 四行程單缸 125cc",
+      "最大馬力": "11.2ps / 8000rpm",
+      "最大扭力": "1.07kgf·m / 6000rpm",
+      "前輪": "120/70-14",
+      "後輪": "130/70-13",
+      "油箱容量": "5.5L",
+      "車重": "114kg",
+      "座高": "770mm"
+    },
+    "featured": true,
+    "createdAt": "2024-01-15"
+  },
+  {
+    "id": "p002",
+    "slug": "kymco-many110",
+    "name": "KYMCO MANY 110",
+    "category": "機車整車",
+    "description": "KYMCO MANY 110 時尚女性速克達，圓潤可愛的外型設計深受年輕族群喜愛。輕巧的車體重量僅86kg，低座高設計讓身形嬌小的騎士也能輕鬆駕馭。搭載110cc四行程引擎，市區通勤省油耐用，是通勤代步的好選擇。",
+    "price": 58000,
+    "stock": 5,
+    "images": ["/images/products/many110-1.jpg", "/images/products/many110-2.jpg"],
+    "specifications": {
+      "引擎": "SOHC 四行程單缸 110cc",
+      "最大馬力": "8.2ps / 7500rpm",
+      "最大扭力": "0.84kgf·m / 6000rpm",
+      "前輪": "90/90-10",
+      "後輪": "100/90-10",
+      "油箱容量": "4.6L",
+      "車重": "86kg",
+      "座高": "725mm"
+    },
+    "featured": true,
+    "createdAt": "2024-02-01"
+  },
+  {
+    "id": "p003",
+    "slug": "sym-jet-sl125",
+    "name": "SYM JET SL 125",
+    "category": "機車整車",
+    "description": "SYM JET SL 125 運動風速克達，造型銳利充滿動感。搭載噴射供油系統，冷車起步順暢無需熱車，同時符合最新環保法規。雙避震前叉與後單槍懸吊，提供穩定的操控感受，是注重性能又追求外觀的騎士首選。",
+    "price": 72000,
+    "salePrice": 69800,
+    "stock": 4,
+    "images": ["/images/products/jetsl125-1.jpg", "/images/products/jetsl125-2.jpg"],
+    "specifications": {
+      "引擎": "SOHC 四行程噴射 125cc",
+      "最大馬力": "11.0ps / 8000rpm",
+      "最大扭力": "1.05kgf·m / 6500rpm",
+      "前輪": "100/80-14",
+      "後輪": "120/70-14",
+      "油箱容量": "5.8L",
+      "車重": "108kg",
+      "座高": "775mm"
+    },
+    "featured": true,
+    "createdAt": "2024-02-15"
+  },
+  {
+    "id": "p004",
+    "slug": "arai-rz-x-helmet",
+    "name": "ARAI RZ-X 全罩安全帽",
+    "category": "安全帽",
+    "description": "ARAI RZ-X 全罩式安全帽，日本原廠製造，通過ECE 22-06國際安全認證。採用PB-SNC超高強度玻璃纖維帽殼，搭配多層EPS泡棉，提供優異的撞擊吸收性能。全方位內裡可拆洗設計，配備極佳的通風系統，即便長途騎乘也保持舒適。",
+    "price": 18000,
+    "salePrice": 16500,
+    "stock": 10,
+    "images": ["/images/products/arai-rzx-1.jpg", "/images/products/arai-rzx-2.jpg"],
+    "specifications": {
+      "認證": "ECE 22-06 / SNELL M2020",
+      "帽殼材質": "PB-SNC 玻璃纖維",
+      "重量": "約1450g",
+      "內裡": "全可拆洗",
+      "通風": "前額通風口 x2 / 後排氣口 x2",
+      "顏色": "消光黑 / 光澤白 / 消光灰"
+    },
+    "featured": false,
+    "createdAt": "2024-03-01"
+  },
+  {
+    "id": "p005",
+    "slug": "shoei-z8-helmet",
+    "name": "SHOEI Z-8 全罩安全帽",
+    "category": "安全帽",
+    "description": "SHOEI Z-8 繼承了GT-Air系列的舒適性，融入Z-7的空力設計哲學。全新空力外殼有效降低高速行駛時的風阻，AIM+ 帽殼提供輕量化同時兼顧強度。內建全天候遮陽片，日夜都能清晰視野，適合台灣多變的天氣條件。",
+    "price": 16500,
+    "stock": 8,
+    "images": ["/images/products/shoei-z8-1.jpg", "/images/products/shoei-z8-2.jpg"],
+    "specifications": {
+      "認證": "ECE 22-06",
+      "帽殼材質": "AIM+",
+      "重量": "約1395g",
+      "內裡": "全可拆洗",
+      "遮陽片": "內建可收納",
+      "顏色": "消光黑 / 白 / 消光紅"
+    },
+    "featured": false,
+    "createdAt": "2024-03-15"
+  },
+  {
+    "id": "p006",
+    "slug": "motul-7100-10w40",
+    "name": "MOTUL 7100 10W-40 機油",
+    "category": "零配件",
+    "description": "MOTUL 7100 全合成四行程機車機油，專為現代高性能四行程引擎設計。採用Ester Core全酯類技術，提供卓越的高溫穩定性與抗磨損性能。適用於所有搭載濕式多片離合器的四行程機車，定期更換可有效延長引擎壽命。",
+    "price": 850,
+    "stock": 50,
+    "images": ["/images/products/motul7100-1.jpg"],
+    "specifications": {
+      "規格": "10W-40",
+      "類型": "全合成",
+      "容量": "1L / 罐",
+      "認證": "JASO MA2 / API SN",
+      "適用": "四行程機車"
+    },
+    "featured": false,
+    "createdAt": "2024-04-01"
+  },
+  {
+    "id": "p007",
+    "slug": "michelin-city-grip2",
+    "name": "Michelin City Grip 2 輪胎",
+    "category": "零配件",
+    "description": "Michelin City Grip 2 都會通勤胎，全新複合橡膠配方在乾濕地都有出色表現。獨特的橫向溝槽設計大幅提升排水效果，下雨天騎乘更安心。胎面耐磨化合物延長使用壽命，是速克達族群的首選通勤胎。",
+    "price": 2200,
+    "stock": 20,
+    "images": ["/images/products/michelin-cg2-1.jpg"],
+    "specifications": {
+      "前胎尺寸": "100/90-14",
+      "後胎尺寸": "120/70-14",
+      "類型": "無內胎",
+      "特性": "四季胎 / 濕地抓地力強"
+    },
+    "featured": false,
+    "createdAt": "2024-04-10"
+  },
+  {
+    "id": "p008",
+    "slug": "rental-kymco-agility125",
+    "name": "KYMCO Agility 125 租賃方案",
+    "category": "租車",
+    "description": "提供日租、週租、月租彈性方案，KYMCO Agility 125 省油耐用，是台中市區代步最佳選擇。車況良好、定期保養，租車前提供詳細說明與安全教學。備有安全帽、雨衣等配件可租借。需提供身份證與駕照，年滿18歲方可租借。",
+    "price": 500,
+    "stock": 6,
+    "images": ["/images/products/agility125-1.jpg"],
+    "specifications": {
+      "日租": "NT$500 / 天",
+      "週租": "NT$2800 / 週",
+      "月租": "NT$8000 / 月",
+      "押金": "NT$3000",
+      "保險": "強制險",
+      "需備文件": "身份證 + 駕照"
+    },
+    "featured": true,
+    "createdAt": "2024-05-01"
+  }
+]
